@@ -50,9 +50,13 @@ p { max-width: 62ch; margin-bottom: 14px; }
 /* ----- Polaroid Frame Style (Photos & Videos) ----- */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 26px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));   /* 3 gambar atas, 3 gambar bawah */
+  gap: 34px 30px;
+  max-width: 940px;
+  margin: 10px auto 0;
 }
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
 .polaroid {
   background: #FAF6F0;
   color: #1E1612;
