@@ -88,11 +88,6 @@ p { max-width: 62ch; margin-bottom: 14px; }
 .stat-box strong { display: block; font-family: "Playfair Display", serif; font-size: 2rem; color: var(--peach-deep); line-height: 1.1; }
 .stat-box span { font-size: .88rem; }
 
-/* ----- Skills (progress bar) ----- */
-.skill { display: grid; grid-template-columns: 170px 1fr 50px; gap: 12px; align-items: center; margin-bottom: 14px; }
-.bar { height: 8px; background: var(--line); border-radius: 999px; overflow: hidden; }
-.bar > i { display: block; height: 100%; background: var(--peach); border-radius: 999px; }
-
 /* ----- Cards ----- */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
 .card {
@@ -201,14 +196,6 @@ body.text-only .hero-grid { grid-template-columns:1fr; }
         <div class="stat-box pop-item"><strong>PAC</strong><span>Main Villain &middot; Theatre Club</span></div>
         <div class="stat-box pop-item"><strong>Muar</strong><span>Born &amp; Raised in Johor</span></div>
       </div>
-    </section>
-
-    <section>
-      <h2>Skills &amp; <span>interests</span></h2>
-      <div class="skill pop-item"><span>Information Management</span><div class="bar"><i style="width:88%"></i></div><span>88%</span></div>
-      <div class="skill pop-item"><span>HTML &amp; CSS Web Design</span><div class="bar"><i style="width:82%"></i></div><span>82%</span></div>
-      <div class="skill pop-item"><span>Stage Acting &amp; Public Speaking</span><div class="bar"><i style="width:85%"></i></div><span>85%</span></div>
-      <div class="skill pop-item"><span>Guitar &amp; Music</span><div class="bar"><i style="width:65%"></i></div><span>65%</span></div>
     </section>
 
     <section id="explore">
